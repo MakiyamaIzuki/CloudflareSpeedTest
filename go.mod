@@ -1,4 +1,4 @@
-module github.com/XIU2/CloudflareSpeedTest
+module github.com/MakiyamaIzuki/CloudflareSpeedTest
 
 go 1.21
 

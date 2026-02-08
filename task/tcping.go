@@ -8,7 +8,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/XIU2/CloudflareSpeedTest/utils"
+	"github.com/MakiyamaIzuki/CloudflareSpeedTest/utils"
 )
 
 const (

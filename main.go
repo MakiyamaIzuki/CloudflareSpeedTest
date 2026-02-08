@@ -9,8 +9,8 @@ import (
 	"runtime"
 	"time"
 
-	"github.com/XIU2/CloudflareSpeedTest/task"
-	"github.com/XIU2/CloudflareSpeedTest/utils"
+	"github.com/MakiyamaIzuki/CloudflareSpeedTest/task"
+	"github.com/MakiyamaIzuki/CloudflareSpeedTest/utils"
 )
 
 var (
